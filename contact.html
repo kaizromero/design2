@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - APEX Engineering</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon">
+                        <div class="logo-inner"></div>
+                    </div>
+                    <div class="logo-text">
+                        <h1>APEX Engineering</h1>
+                        <p>Global Industrial Solutions</p>
+                    </div>
+                </a>
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="about.html" class="nav-link">About Us</a>
+                    <a href="services.html" class="nav-link">Services</a>
+                    <a href="projects.html" class="nav-link">Projects</a>
+                    <a href="industries.html" class="nav-link">Industries</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span class="menu-icon">☰</span>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="about.html" class="mobile-nav-link">About Us</a>
+            <a href="services.html" class="mobile-nav-link">Services</a>
+            <a href="projects.html" class="mobile-nav-link">Projects</a>
+            <a href="industries.html" class="mobile-nav-link">Industries</a>
+            <a href="contact.html" class="mobile-nav-link active">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Contact Us</h1>
+                <p>Ready to transform your operations? Connect with our global team of engineering experts to discuss your project requirements and discover how we can help you succeed.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div>
+                        <h2>Send Us a Message</h2>
+                        <p>Complete the form below and our team will respond within 24 hours to discuss your engineering needs.</p>
+
+                        <div id="formSuccess" class="form-success" style="display: none;">
+                            <p><strong>Thank you for contacting us!</strong></p>
+                            <p>Our engineering team will reach out to you shortly.</p>
+                        </div>
+
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email Address *</label>
+                                    <input type="email" id="email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="company">Company Name</label>
+                                    <input type="text" id="company" name="company">
+                                </div>
+                                <div class="form-group">
+                                    <label for="phone">Phone Number</label>
+                                    <input type="tel" id="phone" name="phone">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="industry">Industry Sector</label>
+                                <select id="industry" name="industry">
+                                    <option value="">Select your industry</option>
+                                    <option value="energy">Energy & Power</option>
+                                    <option value="manufacturing">Manufacturing</option>
+                                    <option value="construction">Construction</option>
+                                    <option value="transportation">Transportation</option>
+                                    <option value="mining">Mining & Resources</option>
+                                    <option value="smart-cities">Smart Cities</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Project Details *</label>
+                                <textarea id="message" name="message" rows="6" placeholder="Tell us about your project requirements, timeline, and objectives..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">✉️ Send Message</button>
+                        </form>
+                    </div>
+
+                    <div>
+                        <h2>Get In Touch</h2>
+                        <div class="contact-info-cards">
+                            <div class="contact-info-card">
+                                <div class="contact-icon">📞</div>
+                                <h3>Phone</h3>
+                                <p class="contact-detail">+1 (555) 123-4567</p>
+                                <p class="contact-note">Mon-Fri 8:00 AM - 6:00 PM EST</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="contact-icon">✉️</div>
+                                <h3>Email</h3>
+                                <p class="contact-detail">info@apexeng.com</p>
+                                <p class="contact-note">Response within 24 hours</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="contact-icon">🕐</div>
+                                <h3>Business Hours</h3>
+                                <p class="contact-detail">Monday - Friday: 8:00 AM - 6:00 PM</p>
+                                <p class="contact-detail">Saturday - Sunday: Closed</p>
+                            </div>
+                            <div class="contact-info-card">
+                                <div class="contact-icon">🌐</div>
+                                <h3>Global Presence</h3>
+                                <p class="contact-detail">50+ Offices Worldwide</p>
+                                <p class="contact-note">Local expertise, global resources</p>
+                            </div>
+                        </div>
+
+                        <div class="emergency-card">
+                            <div class="emergency-icon">💬</div>
+                            <h3>24/7 Emergency Support</h3>
+                            <p>For urgent technical support and critical engineering assistance, our global emergency response team is available around the clock.</p>
+                            <a href="tel:+15551234567" class="btn btn-accent">Call Emergency Line</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-gray">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Global Offices</h2>
+                    <p class="section-description">With locations worldwide, we're always close to our clients and their projects</p>
+                </div>
+                <div class="offices-grid">
+                    <div class="office-card">
+                        <div class="office-icon">📍</div>
+                        <h3>Global Headquarters</h3>
+                        <p class="office-location">Detroit, Michigan, USA</p>
+                        <p class="office-address">123 Innovation Drive, Tech City, MI 48201</p>
+                        <p class="office-contact">📞 +1 (555) 123-4567</p>
+                        <p class="office-contact">✉️ na.info@apexeng.com</p>
+                    </div>
+                    <div class="office-card">
+                        <div class="office-icon">📍</div>
+                        <h3>European Hub</h3>
+                        <p class="office-location">Munich, Germany</p>
+                        <p class="office-address">Technologiestraße 45, 80992 München</p>
+                        <p class="office-contact">📞 +49 89 1234 5678</p>
+                        <p class="office-contact">✉️ eu.info@apexeng.com</p>
+                    </div>
+                    <div class="office-card">
+                        <div class="office-icon">📍</div>
+                        <h3>Asia-Pacific Hub</h3>
+                        <p class="office-location">Singapore</p>
+                        <p class="office-address">1 Marina Boulevard, Singapore 018989</p>
+                        <p class="office-contact">📞 +65 6789 1234</p>
+                        <p class="office-contact">✉️ apac.info@apexeng.com</p>
+                    </div>
+                    <div class="office-card">
+                        <div class="office-icon">📍</div>
+                        <h3>Middle East Office</h3>
+                        <p class="office-location">Dubai, UAE</p>
+                        <p class="office-address">Dubai International Financial Centre</p>
+                        <p class="office-contact">📞 +971 4 567 8900</p>
+                        <p class="office-contact">✉️ me.info@apexeng.com</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon small">
+                            <div class="logo-inner"></div>
+                        </div>
+                        <h3>APEX Engineering</h3>
+                    </div>
+                    <p>Leading the future of global industrial engineering with innovative solutions and cutting-edge technology.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="industries.html">Industries</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li>Industrial Automation</li>
+                        <li>Infrastructure Engineering</li>
+                        <li>Energy Systems</li>
+                        <li>Manufacturing Optimization</li>
+                        <li>Robotics Integration</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>📍 Global Headquarters<br>123 Innovation Drive, Tech City</li>
+                        <li>📞 +1 (555) 123-4567</li>
+                        <li>✉️ info@apexeng.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 APEX Engineering. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Careers</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
